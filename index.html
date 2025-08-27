@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoftieGurl Accessories</title>
+    <style>
+        /* General Styles */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f7e6f3;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: #ffe6f5;
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: 2px solid #ff99cc;
+        }
+
+        header h1 {
+            font-size: 3em;
+            color: #ff66b2;
+            margin: 0;
+            font-family: "Georgia", serif;
+            letter-spacing: 2px;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #ff66b2;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #cc0066;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-color: #fff0f5;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h2 {
+            font-size: 2.5em;
+            color: #ff66b2;
+        }
+
+        .hero p {
+            font-size: 1.2em;
+            max-width: 600px;
+            margin: 20px auto 30px;
+        }
+
+        .btn {
+            background-color: #ff99cc;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #ff66b2;
+        }
+
+        /* Product Section */
+        #products {
+            text-align: center;
+            padding: 60px 0;
+        }
+
+        #products h2 {
+            font-size: 2em;
+            color: #ff66b2;
+            margin-bottom: 40px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background-color: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .product-info {
+            padding: 20px;
+        }
+
+        .product-info h3 {
+            margin-top: 0;
+            color: #ff66b2;
+        }
+
+        .product-info p {
+            margin: 5px 0 15px;
+            color: #777;
+        }
+
+        /* About Section */
+        #about {
+            background-color: #ffe6f5;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        #about h2 {
+            font-size: 2em;
+            color: #ff66b2;
+            margin-bottom: 20px;
+        }
+
+        #about p {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Contact Section */
+        #contact {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        #contact h2 {
+            font-size: 2em;
+            color: #ff66b2;
+            margin-bottom: 20px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .contact-info a {
+            color: #ff66b2;
+            text-decoration: none;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: #ff99cc;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>SoftieGurl Accessories</h1>
+            <nav>
+                <ul>
+                    <li><a href="#products">Shop</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>Your Go-To for All Things Cute & Sparkly</h2>
+            <p>Discover our unique collection of handmade accessories that add a touch of charm to any look.</p>
+            <a href="#products" class="btn">Shop Now</a>
+        </div>
+    </section>
+
+    <section id="products">
+        <div class="container">
+            <h2>Our Products</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="https://img.kwcdn.com/product/fancy/ce573970-a60e-4f33-b346-afdfe8d36ac6.jpg?imageView2/2/w/800/q/70/format/webp" alt="Dainty Floral Earrings">
+                    <div class="product-info">
+                        <h3>Dainty Floral Earrings</h3>
+                        <p>₦2,515</p>
+                        <a href="#" class="btn">Add to Cart</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://img.kwcdn.com/product/fancy/4edb5c6a-b603-48be-86cb-073f0013fbe9.jpg?imageView2/2/w/800/q/70/format/webp" alt="Sparkle Bow Hair Clip">
+                    <div class="product-info">
+                        <h3>Sparkle Bow Hair Clip</h3>
+                        <p>₦5,930</p>
+                        <a href="#" class="btn">Add to Cart</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://img.kwcdn.com/product/fancyalgo/toaster-api/toaster-processor-image-cm2in/eb1450c8-bf6d-11ef-9787-0a580a66d8f5.jpg?imageView2/2/w/800/q/70/format/webp" alt="Pastel Bead Bracelet">
+                    <div class="product-info">
+                        <h3>Pastel Bead Bracelet</h3>
+                        <p>₦9,791</p>
+                        <a href="#" class="btn">Add to Cart</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://img-1.kwcdn.com/product/fancy/d82b4e90-12c2-47f9-9f9c-ffe9aaf1b512.jpg?imageView2/2/w/800/q/70/format/webp" alt="Softie Keychain">
+                    <div class="product-info">
+                        <h3>Softie Keychain</h3>
+                        <p>₦9,990</p>
+                        <a href="#" class="btn">Add to Cart</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2>About SoftieGurl</h2>
+            <p>At SoftieGurl Accessories, we believe that the right accessory can brighten your day. Our mission is to create unique, high-quality, and adorable pieces that reflect a soft and gentle aesthetic. Every item is carefully crafted with love and attention to detail, so you can feel extra special wearing them.</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-info">
+                <p>Have a question or a custom request? We'd love to hear from you!</p>
+                <p>Email: <a href="mailto:zena.ibhawoh@gmail.com">zena.ibhawoh@gmail.com</a></p>
+                <p>Phone: <a href="tel:+2348035649462">08035649462</a></p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 SoftieGurl Accessories. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
